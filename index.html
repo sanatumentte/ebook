@@ -302,16 +302,6 @@ details p{padding:0 20px 20px;color:#4F5E5B}
 .bar .pr{line-height:1.15;font-size:12px;color:#4F5E5B;font-weight:600}
 .bar .pr b{display:block;font-size:22px;color:#2F5C58;font-weight:900}
 
-/* lectura gratis */
-.rd{background:linear-gradient(180deg,#F4EBDD 0%,#FFF6E8 100%)}
-.reader{display:flex;flex-direction:column;align-items:center;gap:14px;margin:26px auto 0;max-width:460px}
-.pgf{margin:0;width:100%;background:#FFFBF3;border:1px solid #F0DCC0;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(31,62,59,.45)}
-.pgf img{display:block;width:100%;height:auto}
-.gate{position:relative;max-width:460px;margin:18px auto 0;text-align:center;background:linear-gradient(180deg,#1F3E3B,#2F5C58);color:#FFF6E8;border-radius:22px;padding:28px 22px 26px;box-shadow:0 24px 60px -28px rgba(31,62,59,.6)}
-.gate h3{font-weight:900;font-size:23px;line-height:1.2;margin:0 0 8px;color:#FFF6E8}
-.gate p{font-size:15px;line-height:1.5;margin:0 0 18px;color:#E5EFEC}
-.gate .btn-gold{display:inline-flex;width:100%;justify-content:center}
-.gimg{display:block;width:100%;max-width:240px;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;margin:0 0 14px;box-shadow:0 14px 30px -16px rgba(31,62,59,.5)}
 @media(min-width:900px){
   .path{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
   .pst{flex-direction:column;gap:18px}
@@ -351,7 +341,44 @@ details p{padding:0 20px 20px;color:#4F5E5B}
 @media(prefers-reduced-motion:reduce){
   .pg *,.pg *::after,.pg *::before{animation:none!important;transition:none!important}
 }
+
+/* pago internacional */
+.intl{margin:8px auto 0;max-width:460px;font-size:15px;line-height:1.45;color:#4F5E5B;text-align:center}
+.intl.lt{color:#E5EFEC}
+.intl+.intl{margin-top:2px}
+.bar{flex-wrap:wrap;row-gap:6px}
+.bar .bar-intl{flex:1 0 100%;margin:0 auto;font-size:13px;line-height:1.35}
+/* testimonios */
+.tg{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.tc{background:#FFFBF3;border:2px solid #F0DCC0;border-radius:20px;padding:20px;margin:0}
+.tc blockquote{margin:0 0 12px;font-size:17px;line-height:1.5;color:#1F3E3B;font-weight:600}
+.tc figcaption{font-size:15px;color:#3F7470}
+@media(min-width:900px){.tg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* legibilidad en celular: ningún texto por debajo de 15 px */
+@media(max-width:899px){
+.eyebrow,.strip,.pill,.micro,.qn,.qlink,.r-n,.ri .m,.ri p,.r-note,.mset,.cf-cap,.cf-cap span,.chip,.gn,.hv1,.hp4,.gv b,.op,.op em,.ok,.foot,.bar .pr,.shot figcaption,.hint,.tl,.row,.dl{font-size:15px}
+.bar .bar-intl{font-size:15px}
+.back a{font-size:15px!important}
+.bar{padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.pg p[style*="font-size:13px"],.pg p[style*="font-size:14px"]{font-size:15px!important}
+}
 </style>
+<!-- Meta Pixel Code -->
+<!-- Reemplazar PIXEL_ID_AQUI por el ID real del píxel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'PIXEL_ID_AQUI');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=PIXEL_ID_AQUI&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="pg">
@@ -395,18 +422,18 @@ document.getElementById('volver').addEventListener('click',function(e){
 <div class="cf-nav"><button type="button" class="cf-arr" id="cfPrev" aria-label="Anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="cf-dots" id="cfDots"></div><button type="button" class="cf-arr" id="cfNext" aria-label="Siguiente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
 <div class="pills"><span class="pill">88 páginas</span><span class="pill">7 módulos</span><span class="pill">3 regalos</span></div>
 <div class="hval">
-<div class="hv1"><span>Incluye 3 regalos de <s>USD 2.00</s> cada uno</span><b>USD 6.00</b></div>
+<div class="hv1"><span>Incluye 3 regalos</span><b>Incluidos con tu compra</b></div>
 <div class="hp">
 <p class="hp1">Valor total: <s>USD 20.99</s></p>
 <p class="hp2"><span>Ahorras USD 16.00 (76 %)</span></p>
 <p class="hp3">Tu inversión:</p>
 <div class="price hpr"><small>USD</small>4.99</div>
 <p class="hp4">Pago único · Acceso inmediato · Sin suscripción</p>
+<p class="intl">Pagas desde cualquier país con tarjeta débito o crédito. Tu banco lo convierte a tu moneda.</p>
 </div>
 </div>
 <a class="btn wide" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51">Quiero mi guía + 3 regalos <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <p class="micro">Acceso inmediato · Pago seguro con Hotmart · Garantía de 7 días</p>
-<p class="micro" style="margin-top:6px"><a href="#lee" style="color:#2F5C58;font-weight:800;text-decoration:underline">Lee gratis o descarga el PDF</a></p>
 </div>
 
 <div class="h-test rise d3" id="test">
@@ -431,7 +458,7 @@ document.getElementById('volver').addEventListener('click',function(e){
 <div class="r-head"><span class="r-lead">Para lo que sientes, la guía puede acompañarte así:</span></div>
 <div class="ri"><h3 id="rTitle"></h3><p id="rHow"></p></div>
 <p class="r-note" id="rSecond" hidden></p>
-<p class="r-note">Es un ejercicio de reconocimiento, no un diagnóstico. La guía ofrece un proceso y herramientas; no promete resultados ni plazos.</p>
+<p class="r-note">Es un ejercicio de reconocimiento, no una evaluación clínica. La guía ofrece un proceso y herramientas; no promete resultados ni plazos.</p>
 <a class="btn wide" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51">Quiero mi guía + 3 regalos</a>
 <button type="button" class="qlink" style="margin-top:12px" id="qAgain">Repetir el test</button>
 </div>
@@ -445,8 +472,8 @@ document.getElementById('volver').addEventListener('click',function(e){
 <!-- CINTA -->
 <div class="marq" aria-hidden="true">
 <div class="mtrack">
-<div class="mset"><span>Psicología basada en evidencia</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Fe cristiana</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>7 módulos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Tests y diagnóstico emocional</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>88 páginas</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>3 regalos incluidos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Garantía de 7 días</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg></div>
-<div class="mset"><span>Psicología basada en evidencia</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Fe cristiana</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>7 módulos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Tests y diagnóstico emocional</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>88 páginas</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>3 regalos incluidos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Garantía de 7 días</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg></div>
+<div class="mset"><span>Psicología basada en evidencia</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Fe cristiana</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>7 módulos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Tests y autoevaluación emocional</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>88 páginas</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>3 regalos incluidos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Garantía de 7 días</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg></div>
+<div class="mset"><span>Psicología basada en evidencia</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Fe cristiana</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>7 módulos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Tests y autoevaluación emocional</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>88 páginas</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>3 regalos incluidos</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg><span>Garantía de 7 días</span><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z" fill="#2F5C58"/></svg></div>
 </div>
 </div>
 
@@ -489,32 +516,21 @@ document.getElementById('volver').addEventListener('click',function(e){
 </div>
 </section>
 
-<!-- LECTURA GRATIS -->
-<section class="sec rd" id="lee">
-<div class="wrap" style="text-align:center">
-<p class="eyebrow">Lectura gratis</p>
-<h2 class="h2">Lee las primeras páginas. Gratis.</h2>
-<p class="lead">Páginas reales del ebook, hasta el capítulo 2.</p>
-<div class="dlrow"><a class="dl" href="Muestra-gratis-Que-hago-con-mi-vida.pdf" download="Muestra-gratis-Que-hago-con-mi-vida.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Descargar muestra gratis (PDF)</a></div>
-</div>
-</section>
-
 <!-- REGALOS -->
 <section class="sec gifts" id="regalos">
 <div class="wrap">
 <div style="text-align:center;max-width:720px;margin:0 auto 34px">
 <p class="eyebrow">Incluidos con tu compra</p>
 <h2 class="h2">Y te llevas 3 regalos.</h2>
-<p class="lead" style="color:#44524F">Cada uno valía USD 2.00.</p>
 </div>
 <div class="gg">
-<div class="gc"><span class="gn">Regalo 1</span><span class="gw"><img class="gcov" src="img/regalo-1.png" alt="Portada: Bitácora emocional y espiritual de 21 días" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>Bitácora emocional y espiritual de 21 días</h3><p>Un espacio diario para registrar lo que sientes.</p><div class="gv">Antes <span class="old">USD 2.00</span><b>Hoy: incluido</b></div></div>
-<div class="gc"><span class="gn">Regalo 2</span><span class="gw"><img class="gcov" src="img/regalo-2.png" alt="Portada: 10 bloqueos que apagan tu propósito" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>10 bloqueos que apagan tu propósito</h3><p>Los patrones que frenan tus decisiones.</p><div class="gv">Antes <span class="old">USD 2.00</span><b>Hoy: incluido</b></div></div>
-<div class="gc"><span class="gn">Regalo 3</span><span class="gw"><img class="gcov" src="img/regalo-3.png" alt="Portada: Test ¿En qué temporada espiritual estás?" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>Test: ¿En qué temporada espiritual estás?</h3><p>Ubica tu etapa y por dónde empezar.</p><div class="gv">Antes <span class="old">USD 2.00</span><b>Hoy: incluido</b></div></div>
+<div class="gc"><span class="gn">Regalo 1</span><span class="gw"><img class="gcov" src="img/regalo-1.png" alt="Portada: Bitácora emocional y espiritual de 21 días" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>Bitácora emocional y espiritual de 21 días</h3><p>Un espacio diario para registrar lo que sientes.</p><div class="gv"><b>Incluido con tu compra</b></div></div>
+<div class="gc"><span class="gn">Regalo 2</span><span class="gw"><img class="gcov" src="img/regalo-2.png" alt="Portada: 10 bloqueos que apagan tu propósito" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>10 bloqueos que apagan tu propósito</h3><p>Los patrones que frenan tus decisiones.</p><div class="gv"><b>Incluido con tu compra</b></div></div>
+<div class="gc"><span class="gn">Regalo 3</span><span class="gw"><img class="gcov" src="img/regalo-3.png" alt="Portada: Test ¿En qué temporada espiritual estás?" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><h3>Test: ¿En qué temporada espiritual estás?</h3><p>Ubica tu etapa y por dónde empezar.</p><div class="gv"><b>Incluido con tu compra</b></div></div>
 </div>
 <div class="gdeal">
-<p class="gd1">Antes: <span class="old">USD 6.00</span> en regalos</p>
 <p class="gd2">Hoy te llevas todo por <b>USD 4.99</b></p>
+<p class="intl lt">Pagas desde cualquier país con tarjeta débito o crédito. Tu banco lo convierte a tu moneda.</p>
 <p class="gd3">La guía de 88 páginas + los 3 regalos.</p>
 <a class="btn btn-gold wide" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51">Quiero todo por USD 4.99</a>
 </div>
@@ -530,7 +546,7 @@ document.getElementById('volver').addEventListener('click',function(e){
 <div class="hint"><span>Desliza para ver todos los módulos</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3F7470" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
 <div class="rail">
 <div class="mod"><img class="mcv" src="img/modulo-1.jpg" alt="Portada original del módulo 01" width="376" height="532" loading="lazy"><h3>El despertar del propósito</h3><p>Éxito vs. propósito, señales y un test.</p><div class="chips"><span class="chip">Test</span></div></div>
-<div class="mod"><img class="mcv" src="img/modulo-2.jpg" alt="Portada original del módulo 02" width="376" height="532" loading="lazy"><h3>Las raíces del estancamiento</h3><p>Autosabotaje, culpa y heridas. Con diagnóstico.</p><div class="chips"><span class="chip">Diagnóstico</span><span class="chip">Ejercicio</span></div></div>
+<div class="mod"><img class="mcv" src="img/modulo-2.jpg" alt="Portada original del módulo 02" width="376" height="532" loading="lazy"><h3>Las raíces del estancamiento</h3><p>Autosabotaje, culpa y heridas. Con autoevaluación.</p><div class="chips"><span class="chip">Autoevaluación</span><span class="chip">Ejercicio</span></div></div>
 <div class="mod"><img class="mcv" src="img/modulo-3.png" alt="Portada original del módulo 03" width="376" height="532" loading="lazy"><h3>Una mente renovada</h3><p>Tu diálogo interno, con técnicas.</p><div class="chips"><span class="chip">Técnicas</span></div></div>
 <div class="mod"><img class="mcv" src="img/modulo-4.png" alt="Portada original del módulo 04" width="376" height="532" loading="lazy"><h3>Dios no se equivocó contigo</h3><p>Identidad y propósito, con test.</p><div class="chips"><span class="chip">Test</span></div></div>
 <div class="mod"><img class="mcv" src="img/modulo-5.png" alt="Portada original del módulo 05" width="376" height="532" loading="lazy"><h3>Discernir la voz de Dios en medio del ruido</h3><p>Distingue la voz de Dios de la del miedo.</p><div class="chips"><span class="chip">Ejercicios</span></div></div>
@@ -552,14 +568,16 @@ document.getElementById('volver').addEventListener('click',function(e){
 <div class="oc">
 <div class="orows">
 <div class="orow"><img class="oimg book" src="img/portada.png" alt="Portada de la guía ¿Qué hago con mi vida?" width="376" height="532" loading="lazy"><div class="ot"><span class="ok">La guía · 88 páginas</span><b>¿Qué hago con mi vida?</b><div class="op">Antes <span class="old">USD 14.99</span></div></div></div>
-<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-1.png" alt="Portada: Bitácora emocional y espiritual de 21 días" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 1</span><b>Bitácora emocional y espiritual de 21 días</b><div class="op">Antes <span class="old">USD 2.00</span> <em>Hoy: incluido</em></div></div></div>
-<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-2.png" alt="Portada: 10 bloqueos que apagan tu propósito" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 2</span><b>10 bloqueos que apagan tu propósito</b><div class="op">Antes <span class="old">USD 2.00</span> <em>Hoy: incluido</em></div></div></div>
-<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-3.png" alt="Portada: Test: ¿En qué temporada espiritual estás?" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 3</span><b>Test: ¿En qué temporada espiritual estás?</b><div class="op">Antes <span class="old">USD 2.00</span> <em>Hoy: incluido</em></div></div></div>
+<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-1.png" alt="Portada: Bitácora emocional y espiritual de 21 días" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 1</span><b>Bitácora emocional y espiritual de 21 días</b><div class="op"><em>Incluido con tu compra</em></div></div></div>
+<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-2.png" alt="Portada: 10 bloqueos que apagan tu propósito" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 2</span><b>10 bloqueos que apagan tu propósito</b><div class="op"><em>Incluido con tu compra</em></div></div></div>
+<div class="orow"><span class="ow2"><img class="oimg" src="img/regalo-3.png" alt="Portada: Test: ¿En qué temporada espiritual estás?" width="447" height="447" loading="lazy"><span class="rg" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span></span><div class="ot"><span class="ok">Regalo 3</span><b>Test: ¿En qué temporada espiritual estás?</b><div class="op"><em>Incluido con tu compra</em></div></div></div>
 </div>
 <div class="save"><span>Valor total: <span class="old">USD 20.99</span></span><b>Ahorras USD 16.00 (76 %)</b></div>
 <p style="margin-top:4px;font-weight:700;color:#2F5C58">Tu inversión:</p>
 <div class="price"><small>USD</small>4.99</div>
-<p style="margin:2px 0 22px;font-size:14px;color:#4F5E5B">Pago único · Acceso inmediato · Sin suscripción</p>
+<p style="margin:2px 0 6px;font-size:15px;color:#4F5E5B">Pago único · Acceso inmediato · Sin suscripción</p>
+<p class="intl" style="margin-bottom:6px">Pagas desde cualquier país con tarjeta débito o crédito. Tu banco lo convierte a tu moneda.</p>
+<div style="height:12px"></div>
 <a class="btn wide" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51" style="font-size:19px;min-height:64px">Quiero mi guía + 3 regalos <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <div class="guar"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2F5C58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><div><b>Garantía de 7 días.</b> Si la guía no es lo que esperabas, recibes tu dinero de vuelta durante los 7 días posteriores a tu compra.</div></div>
 <p style="margin-top:16px;font-size:13px;color:#4F5E5B">Pago 100% seguro con Hotmart · Accede desde celular, tablet o computador</p>
@@ -580,6 +598,20 @@ document.getElementById('volver').addEventListener('click',function(e){
 <p>Su misión: unir la ciencia de la mente con la verdad de Dios.</p>
 <p class="script" style="font-size:22px;color:#3F7470;margin-top:18px;line-height:1.35">sanatumentte: donde el dolor es acompañado con amor.</p>
 </div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIOS -->
+<!-- REEMPLAZAR CON TESTIMONIOS REALES. NO PUBLICAR CON TEXTO DE EJEMPLO -->
+<!-- Para mostrar la sección, quita style="display:none" de la etiqueta <section> -->
+<section class="sec testi" id="testimonios" style="display:none">
+<div class="wrap">
+<h2 class="h2" style="text-align:center;margin-bottom:28px">Lo que dicen quienes ya la leyeron</h2>
+<div class="tg">
+<figure class="tc"><blockquote>“Frase corta de ejemplo sobre lo que le ayudó la guía.”</blockquote><figcaption><b>Nombre</b> · País</figcaption></figure>
+<figure class="tc"><blockquote>“Frase corta de ejemplo sobre lo que le ayudó la guía.”</blockquote><figcaption><b>Nombre</b> · País</figcaption></figure>
+<figure class="tc"><blockquote>“Frase corta de ejemplo sobre lo que le ayudó la guía.”</blockquote><figcaption><b>Nombre</b> · País</figcaption></figure>
 </div>
 </div>
 </section>
@@ -624,7 +656,9 @@ document.getElementById('volver').addEventListener('click',function(e){
 <svg class="leaf" style="right:-24px;top:-10px;transform:rotate(200deg);opacity:.35" viewBox="0 0 120 220" width="130" height="240" aria-hidden="true"><path d="M60 215 C 58 150 66 90 60 6" fill="none" stroke="#A9C7C0" stroke-width="2.4" stroke-linecap="round"/><g fill="#A9C7C0"><path d="M60 170 C 40 160 26 142 24 120 C 46 124 60 142 60 170Z"/><path d="M60 150 C 80 140 94 122 96 100 C 74 104 60 122 60 150Z"/><path d="M60 118 C 42 108 30 92 28 72 C 48 76 60 94 60 118Z"/><path d="M60 92 C 78 82 90 66 92 46 C 72 50 60 68 60 92Z"/><path d="M60 62 C 46 54 38 40 36 26 C 52 30 60 44 60 62Z"/></g></svg>
 <div class="wrap narrow">
 <h2 class="h2">Hoy puedes empezar a ordenar tu camino.</h2>
-<p class="lead" style="color:#E5EFEC;margin:16px auto 30px">Guía + 3 regalos. USD 4.99, pago único.</p>
+<p class="lead" style="color:#E5EFEC;margin:16px auto 8px">Guía + 3 regalos. USD 4.99, pago único.</p>
+<p class="intl lt">Pagas desde cualquier país con tarjeta débito o crédito. Tu banco lo convierte a tu moneda.</p>
+<div style="height:22px"></div>
 <a class="btn btn-gold wide" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51" style="font-size:19px;min-height:64px">Quiero mi guía + 3 regalos <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F3E3B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <p class="script slogan">sanatumentte: donde el dolor es acompañado con amor.</p>
 </div>
@@ -636,6 +670,7 @@ document.getElementById('volver').addEventListener('click',function(e){
 <div class="bar">
 <div class="pr">Guía + 3 regalos<b>USD 4.99</b></div>
 <a class="btn sm" href="https://pay.hotmart.com/C102035146Q?off=6tq61vql&amp;hotfeature=51">Quiero la mía</a>
+<p class="intl bar-intl">Pagas desde cualquier país con tarjeta débito o crédito. Tu banco lo convierte a tu moneda.</p>
 </div>
 
 </div>
@@ -649,7 +684,7 @@ var Q=[
 ];
 var D={
 a:{title:'Cuando haces todo “bien” y aun así sientes vacío',how:'La guía te ayuda a diferenciar entre éxito y propósito, a reconocer las señales de desconexión y a ubicar tu punto de partida con un test.',short:'el vacío aunque cumplas con todo'},
-d:{title:'Cuando algo interno te frena',how:'Te acompaña a trabajar la culpa, el autosabotaje y el diálogo interno, con diagnóstico emocional y técnicas psicológicas y bíblicas para renovar tu mente.',short:'la culpa y el autosabotaje'},
+d:{title:'Cuando algo interno te frena',how:'Te acompaña a trabajar la culpa, el autosabotaje y el diálogo interno, con autoevaluación emocional y técnicas psicológicas y bíblicas para renovar tu mente.',short:'la culpa y el autosabotaje'},
 b:{title:'Cuando no sabes quién eres ni para qué estás',how:'Aborda tu identidad y tu propósito desde la fe, e incluye un test de mapa de propósito como punto de partida para buscar claridad.',short:'tu identidad y tu propósito'},
 e:{title:'Cuando no distingues la voz de Dios de tu miedo',how:'Ofrece ejercicios para diferenciar la voz de Dios, la del miedo y la de tu mente.',short:'el discernimiento'},
 c:{title:'Cuando te cuesta pasar de la idea a la acción',how:'Une hábitos con tu vida espiritual y da herramientas de organización emocional y espiritual para dar pasos concretos.',short:'dar pasos concretos'},
@@ -724,6 +759,13 @@ cf.addEventListener('pointerleave',end);
 items.forEach(function(it,i){it.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false;return;}if(i!==active)go(i);});});
 render();
 })();
+</script>
+<script>
+/* Píxel de Meta: InitiateCheckout en cada clic que lleva a Hotmart */
+document.addEventListener('click',function(e){
+var a=e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');
+if(a&&window.fbq)fbq('track','InitiateCheckout',{value:4.99,currency:'USD'});
+});
 </script>
 </body>
 </html>

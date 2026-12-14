@@ -768,5 +768,17 @@ var a=e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');
 if(a&&window.fbq)fbq('track','InitiateCheckout',{value:4.99,currency:'USD'});
 });
 </script>
+<script>
+/* Origen de la venta: pasa la marca ?src= al enlace de pago de Hotmart */
+(function(){
+  var src = new URLSearchParams(location.search).get('src');
+  if(!src || !/^[\w-]{1,30}$/.test(src)) return;
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){
+    var u = new URL(a.href);
+    u.searchParams.set('src', src);
+    a.href = u.toString();
+  });
+})();
+</script>
 </body>
 </html>

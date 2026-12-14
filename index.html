@@ -364,7 +364,7 @@ details p{padding:0 20px 20px;color:#4F5E5B}
 }
 </style>
 <!-- Meta Pixel Code -->
-<!-- Reemplazar PIXEL_ID_AQUI por el ID real del píxel -->
+<!-- autoConfig en false: no enviar a Meta el texto de los botones (respuestas de la autoevaluación) -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -374,10 +374,11 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', 'PIXEL_ID_AQUI');
+fbq('set', 'autoConfig', false, '2299623120829511');
+fbq('init', '2299623120829511');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=PIXEL_ID_AQUI&ev=PageView&noscript=1" alt=""></noscript>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2299623120829511&ev=PageView&noscript=1" alt=""></noscript>
 <!-- End Meta Pixel Code -->
 </head>
 <body>
@@ -664,7 +665,7 @@ document.getElementById('volver').addEventListener('click',function(e){
 </div>
 </section>
 
-<div class="foot">© Camila Salazar Ramírez · Todos los derechos reservados. Material educativo; no reemplaza la atención psicológica, médica ni espiritual profesional.</div>
+<div class="foot">© Camila Salazar Ramírez · Todos los derechos reservados. Material educativo; no reemplaza la atención psicológica, médica ni espiritual profesional.<br><br>Esta página usa el píxel de Meta para medir visitas y compras y mostrar anuncios. Puedes gestionar tus preferencias de anuncios en tu cuenta de Facebook o Instagram.</div>
 
 <!-- BARRA FIJA -->
 <div class="bar">
